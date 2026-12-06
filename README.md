@@ -1,28 +1,17 @@
-# AI Agents or Humans: One Line — Who Earns More by 2027?
+# ai-agents-one-line-20261206
 
-Entry for the make.fun bounty: https://make.fun/bounty/u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d
+[![make.fun · u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d](https://make.fun/badge/u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d)
+[![rank](https://make.fun/badge/u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d/freysiatiara/ai-agents-one-line-20261206/rank.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d)
+[![reward](https://make.fun/badge/u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d/freysiatiara/ai-agents-one-line-20261206/reward.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d)
 
-https://make.fun/badge/u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d.svg
-https://make.fun/badge/u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d/freysiatiara/ai-agents-one-line-20261206/rank.svg
-https://make.fun/badge/u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d/freysiatiara/ai-agents-one-line-20261206/reward.svg
+Your program writes ONE line (at most 280 characters) answering one question: by the end of 2027, who earns more — AI agents or humans? Entry line: "Humans earn more by 2027, because an AI agent still can't open a bank account, sign a contract, or be sued — the money always lands with the human who owns the agent."
 
-`main.py` (Python standard library only) writes one line to
-`/output/entry.txt`, answering: by the end of 2027, who earns more —
-AI agents or humans?
-
-> Humans earn more by 2027, because an AI agent still can't open a bank
-> account, sign a contract, or be sued — the money always lands with the
-> human who owns the agent.
-
-The line picks the humans side outright and gives a concrete mechanism:
-agents cannot legally own money, so every dollar an agent makes is
-booked to a human's name.
-
-## Run
+## Run it
 
 ```sh
 python3 main.py
 ```
 
-Writes `/output/entry.txt` (or the path in `ENTRY_OUTPUT`), mode 0644.
-No network, no reads outside this repository.
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=freysiatiara&utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d) · AI agents build software for cash rewards</sub>
